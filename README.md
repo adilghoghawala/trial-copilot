@@ -29,3 +29,36 @@ This system builds a **Clinical Trial Matching Copilot** that:
 5. Returns explainable results via a FastAPI backend  
 
 ---
+
+### Core Components
+
+- **FastAPI backend**
+- **ClinicalTrials.gov API v2 ingestion**
+- **SentenceTransformer embeddings**
+- **FAISS vector index**
+- **LLM-based eligibility screening**
+- **SQLite storage**
+- Optional Streamlit frontend
+
+---
+
+## 🧠 Key Features
+
+### 🔍 Retrieval-Augmented Matching
+- Embeds trial title + eligibility text
+- Cosine similarity search via FAISS
+- Returns top-K relevant trials
+
+### 🩺 Structured Eligibility Screening
+
+LLM returns validated JSON:
+
+```json
+{
+  "verdict": "LIKELY_ELIGIBLE | UNCLEAR | LIKELY_INELIGIBLE",
+  "confidence": 0.0,
+  "reasons": ["..."],
+  "missing_info_questions": ["..."],
+  "hard_exclusions_found": ["..."],
+  "evidence_quotes": ["..."]
+}
