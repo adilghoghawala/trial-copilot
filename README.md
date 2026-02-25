@@ -42,14 +42,14 @@ This system builds a **Clinical Trial Matching Copilot** that:
 
 ---
 
-## 🧠 Key Features
+## Key Features
 
-### 🔍 Retrieval-Augmented Matching
+### Retrieval-Augmented Matching
 - Embeds trial title + eligibility text
 - Cosine similarity search via FAISS
 - Returns top-K relevant trials
 
-### 🩺 Structured Eligibility Screening
+### Structured Eligibility Screening
 
 LLM returns validated JSON:
 
