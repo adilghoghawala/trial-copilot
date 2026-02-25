@@ -1,0 +1,9 @@
+from app.eligibility_llm import screen_eligibility_llm
+
+patient = "62 y/o female with metastatic NSCLC adenocarcinoma. EGFR exon 19 deletion+. Prior osimertinib."
+trial_title = "Example NSCLC EGFR Trial"
+elig = "Inclusion: EGFR mutation positive; age >= 18. Exclusion: prior EGFR TKI not allowed."
+
+print(
+    screen_eligibility_llm(patient, trial_title, elig).model_dump()
+)
